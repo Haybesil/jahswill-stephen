@@ -7,9 +7,9 @@ const cormorant = Cormorant_Garamond({ subsets: ['latin'], variable: '--font-cor
 const dmSans = DM_Sans({ subsets: ['latin'], variable: '--font-inter' })
 
 export const metadata: Metadata = {
-  title: 'In Loving Memory of Stephen — 1942–2026',
-  description: 'Memorial invitation and service details for Stephen, including Zoom meeting access.',
-  generator: 'v0.app',
+  title: 'In Loving Memory of Br. Stephen N. Igwezuor — 1942–2026',
+  description: 'Memorial invitation and service details for Br. Stephen N. Igwezuor, including Zoom meeting access.',
+  generator: '',
 }
 
 export const viewport: Viewport = { colorScheme: 'dark', themeColor: '#1a2744' }
