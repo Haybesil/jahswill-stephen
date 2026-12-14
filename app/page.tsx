@@ -44,7 +44,7 @@ const lifeMarks = [
   ["20 October 1942", "Born to Igwe Uzor and Mara Ugwu"],
   ["29 May 1965", "Symbolized his dedication by baptism"],
   ["Benue State", "Married Sister Chinyere Salome"],
-  ["2016", "Sister Chinyere finished her earthly course"],
+  ["2015", "Sister Chinyere finished her earthly course"],
   ["8 December 2026", "Fell asleep in death, after 61 years of dedicated service"],
 ] as const;
 
