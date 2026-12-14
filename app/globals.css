@@ -3,15 +3,15 @@
 @import 'shadcn/tailwind.css';
 
 :root {
-  --background: #fbf8f3;
-  --foreground: #302326;
-  --card: #f2ebe3;
-  --muted: #635958;
-  --line: #ded4cb;
-  --accent: #91666b;
-  --wine: #462d34;
-  --ink: #302326;
-  --cream: #fbf8f3;
+  --background: #1a2744;
+  --foreground: #fbf8f3;
+  --card: #1a2744;
+  --muted: rgba(255, 255, 255, .72);
+  --line: rgba(255, 255, 255, .18);
+  --accent: #d7b2b3;
+  --wine: #1a2744;
+  --ink: #fbf8f3;
+  --cream: #1a2744;
   --radius: .25rem;
 }
 
