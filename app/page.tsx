@@ -396,10 +396,10 @@ function Biography() {
 
           <div className="max-w-3xl space-y-6 text-base leading-8 text-white/75">
             <p>
-              Born on 20 October 1942 to Igwe Uzor and his wife Mara Ugwu.
+              Born on 20 October 1942 to Igwe Uzor and his wife Maraugwu Okoro.
             </p>
             <p>
-              He later lived with his uncle Uzordinmma, a well-known businessman
+              He later lived with his uncle Thompson Uzodinma, a well-known businessman
               and contractor with a flourishing building-materials business in
               Nsukka and parts of Benue State (Otukpo and Gboko). It was during
               this time that he came in contact with the truth. Brothers were
@@ -418,7 +418,7 @@ function Biography() {
               Brother Uzor, as he was fondly called in Benue State where he
               served a better part of his life, got married to his dear wife
               Sister Chinyere Salome, who served Jehovah alongside him until her
-              death in 2016. Jehovah blessed the union with four children: Linda
+              death in 2015. Jehovah blessed the union with four children: Linda
               Uzowei, Jahswill Stephen, Samuel Stephen and Eunice Stephen. They
               worked hard to bring them up in the way of Jehovah. They never
               missed an assembly, convention or Memorial for any reason. For
@@ -501,7 +501,7 @@ export default function Page() {
         <Programme />
         <Gathering />
         <ZoomSection />
-        <Biography />
+        {/* <Biography /> */}
       </main>
       <footer className="px-6 pb-10 pt-4 text-center sm:px-10">
         <p className="font-serif text-lg">
