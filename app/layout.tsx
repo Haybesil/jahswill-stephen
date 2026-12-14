@@ -7,7 +7,7 @@ const cormorant = Cormorant_Garamond({ subsets: ['latin'], variable: '--font-cor
 const dmSans = DM_Sans({ subsets: ['latin'], variable: '--font-inter' })
 
 export const metadata: Metadata = {
-  title: 'In Loving Memory of Stephen — 1986–2026',
+  title: 'In Loving Memory of Stephen — 1942–2026',
   description: 'Memorial invitation and service details for Stephen, including Zoom meeting access.',
   generator: 'v0.app',
 }
