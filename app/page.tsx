@@ -66,7 +66,7 @@ function Entry({ onEnter }: { onEnter: () => void }) {
           <p className="mb-6 text-xs uppercase tracking-[.32em] text-white/80">
             In loving memory
           </p>
-          <h1 className="font-serif text-3xl font-normal leading-[1.05] tracking-tight sm:text-7xl md:text-8xl">
+          <h1 className="font-serif text-5xl font-normal leading-[1.05] tracking-tight sm:text-7xl md:text-8xl">
             {memorial.name}
           </h1>
           <p className="mt-6 text-sm tracking-[.25em] text-white/85">
