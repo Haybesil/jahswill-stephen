@@ -15,12 +15,15 @@ import type { LucideIcon } from "lucide-react";
 import Image from "next/image";
 
 const memorial = {
-  name: "Stephen Nwabueze Igweuzor",
+  name: "Br. Stephen Igweuzor",
   firstName: "Stephen",
   years: "1942 — 2026",
   date: "Friday, 18 December 2026",
   time: "11:00 AM",
   venue: "Kingdom Hall of Jehovah’s Witnesses",
+  speaker: "Emmanuel Nwanze",
+  chairman: "Joseph Iwunze",
+  closing_prayer: "Emmanuel Nwanze",
   address:
     "Plot 4 Watchtower Crescent, opposite Azkol Fuel Station, off Ado/Langbasa Road, Ajah, Lagos",
   meetingId: "967 844 1025",
@@ -56,14 +59,14 @@ function Entry({ onEnter }: { onEnter: () => void }) {
         height={1024}
         priority
         sizes="100vw"
-        className="absolute inset-0 z-[1] m-auto max-h-svh w-auto max-w-full object-contain"
+        className="absolute inset-x-0 top-0 z-1 mx-auto mt-6 max-h-[90svh] w-auto max-w-full object-contain md:inset-0 md:m-auto md:max-h-svh"
       />
       <div className="absolute inset-0 z-10 flex items-center justify-center px-6">
         <div className="flex max-w-3xl flex-col items-center">
           <p className="mb-6 text-xs uppercase tracking-[.32em] text-white/80">
             In loving memory
           </p>
-          <h1 className="font-serif text-3xl font-normal leading-[1.05] tracking-tight sm:text-7xl md:text-8xl">
+          <h1 className="font-serif text-5xl font-normal leading-[1.05] tracking-tight sm:text-7xl md:text-8xl">
             {memorial.name}
           </h1>
           <p className="mt-6 text-sm tracking-[.25em] text-white/85">
@@ -80,7 +83,7 @@ function Entry({ onEnter }: { onEnter: () => void }) {
             View programme <ArrowRight size={15} />
           </button>
           <p className="mt-16 font-serif text-xl italic text-white/90">
-            Remembered with love, cherished always
+            Jehovah Remembers
           </p>
         </div>
       </div>
@@ -170,15 +173,17 @@ function Programme() {
           </p>
           <p className="mt-8 max-w-xl text-base leading-7 text-white/75">
             Family and friends are invited to a memorial talk in honour of
-            Stephen. We will remember his life and find comfort in the hope of
-            the resurrection promised in God’s Word.
+            Br. Stephen N. Igweuzor. We will remember his life and find comfort in the hope of
+            the resurrection promised in God’s Word. (John 5:29)
           </p>
           <dl className="mt-10 grid gap-6 border-t border-white/15 pt-8 sm:grid-cols-3">
             <div>
               <dt className="text-[0.65rem] uppercase tracking-[.18em] text-white/50">
-                Service
+                Arrangements
               </dt>
-              <dd className="mt-2 font-serif text-xl">Memorial (Funeral) Talk</dd>
+              <dd className="mt-2 font-serif text-xl">
+                Memorial (Funeral) Talk
+              </dd>
             </div>
             <div>
               <dt className="text-[0.65rem] uppercase tracking-[.18em] text-white/50">
@@ -191,6 +196,24 @@ function Programme() {
                 Time
               </dt>
               <dd className="mt-2 font-serif text-xl">{memorial.time}</dd>
+            </div>
+            <div>
+              <dt className="text-[0.65rem] uppercase tracking-[.18em] text-white/50">
+                Speaker
+              </dt>
+              <dd className="mt-2 font-serif text-xl">{memorial.speaker}</dd>
+            </div>
+            <div>
+              <dt className="text-[0.65rem] uppercase tracking-[.18em] text-white/50">
+                Chairman
+              </dt>
+              <dd className="mt-2 font-serif text-xl">{memorial.chairman}</dd>
+            </div>
+            <div>
+              <dt className="text-[0.65rem] uppercase tracking-[.18em] text-white/50">
+                Closing Prayer
+              </dt>
+              <dd className="mt-2 font-serif text-xl">{memorial.closing_prayer}</dd>
             </div>
           </dl>
         </div>
@@ -251,8 +274,8 @@ function Gathering() {
         </article>
         <blockquote className="flex flex-col justify-between border border-white/15 p-7 sm:p-10">
           <p className="font-serif text-2xl leading-snug text-white/90 italic sm:text-3xl">
-            Though we deeply miss Stephen, we find comfort in Jehovah’s promise
-            of a resurrection.
+            Though we deeply miss Br. Stephen Nwabueze Igweuzor, we find comfort in Jehovah’s promise
+            of a resurrection. (Isa 22:19)
           </p>
           <p className="mt-10 text-[0.68rem] uppercase tracking-[.22em] text-white/50">
             A hope that lives on
