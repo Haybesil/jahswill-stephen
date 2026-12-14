@@ -105,7 +105,7 @@ function Header({
           href="#programme"
           className="min-w-0 font-serif text-lg tracking-wide sm:text-xl"
         >
-          {memorial.firstName}
+          Br. SNI
           <span className="ml-3 text-sm tracking-[.18em] text-white/55">
             {memorial.years}
           </span>
