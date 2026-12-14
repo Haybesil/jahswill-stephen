@@ -276,7 +276,7 @@ function Header({
           className="font-serif text-2xl tracking-wide"
           aria-label="Stephen memorial invitation"
         >
-          S<span className="mx-1 text-[#d7b2b3]">&</span>M
+          St<span className="mx-1 text-[#d7b2b3]"></span>
         </a>
         <nav className="hidden items-center gap-8 sm:flex">
           {navItems.map(([label, href]) => (
