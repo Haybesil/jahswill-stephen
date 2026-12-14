@@ -49,7 +49,7 @@ function Entry({ onEnter }: { onEnter: () => void }) {
         fill
         priority
         sizes="100vw"
-        className="scale-125 object-cover object-center blur-3xl"
+        className="scale-125 object-cover object-center blur-3xl -translate-x-[7%]"
       />
       <div className="absolute inset-0 bg-[#1a2744]/80 backdrop-blur-2xl" />
       <Image
@@ -59,7 +59,7 @@ function Entry({ onEnter }: { onEnter: () => void }) {
         height={1024}
         priority
         sizes="100vw"
-        className="absolute inset-x-0 top-0 z-1 mx-auto mt-6 max-h-[60svh] w-auto max-w-full object-contain md:inset-0 md:m-auto md:max-h-svh"
+        className="absolute inset-x-0 top-0 z-1 mx-auto mt-6 max-h-[60svh] w-auto max-w-full -translate-x-[7%] scale-[1.08] object-contain md:inset-0 md:m-auto md:max-h-svh"
       />
       <div className="absolute inset-0 z-10 flex items-center justify-center px-6">
         <div className="flex max-w-3xl flex-col items-center">
@@ -158,7 +158,7 @@ function Programme() {
             alt="Portrait of Stephen Nwabueze Igweuzor"
             fill
             sizes="(max-width: 1024px) 80vw, 22rem"
-            className="object-contain"
+            className="scale-[1.12] object-contain -translate-x-[7%]"
           />
         </figure>
         <div className="lg:pb-4">
