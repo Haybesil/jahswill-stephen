@@ -22,9 +22,12 @@ const navItems = [
 ]
 
 function Entry({ onEnter }: { onEnter: () => void }) {
-  return <main className="relative flex min-h-svh items-center justify-center overflow-hidden bg-[#241b1d] px-6 py-16 text-center text-white">
-    <Image src="/memorial-hero.png" alt="Portrait of Stephen" width={775} height={1024} priority sizes="100vw" className="absolute inset-0 m-auto max-h-svh w-auto max-w-full object-contain" />
-    <div className="relative z-10 flex max-w-3xl flex-col items-center">
+  return <main className="relative flex min-h-svh items-center justify-center overflow-hidden bg-[#152238] px-6 py-16 text-center text-white">
+    <Image src="/memorial-hero.png" alt="" aria-hidden="true" fill priority sizes="100vw" className="scale-125 object-cover object-center blur-3xl" />
+    <div className="absolute inset-0 bg-[#1a2744]/75 backdrop-blur-2xl" />
+    <Image src="/memorial-hero.png" alt="Portrait of Stephen" width={775} height={1024} priority sizes="100vw" className="absolute inset-0 z-[1] m-auto max-h-svh w-auto max-w-full object-contain" />
+    <div className="absolute inset-0 z-10 flex items-center justify-center px-6">
+    <div className="flex max-w-3xl flex-col items-center">
       <p className="mb-6 text-xs uppercase tracking-[.32em] text-white/80">In loving memory</p>
       <h1 className="font-serif text-6xl font-normal leading-[1.05] tracking-tight sm:text-7xl md:text-8xl">{memorial.name}</h1>
       <p className="mt-6 text-sm tracking-[.25em] text-white/85">{memorial.years}</p>
@@ -32,6 +35,7 @@ function Entry({ onEnter }: { onEnter: () => void }) {
       <p className="text-sm tracking-[.18em] text-white/85">Memorial service · Lagos, Nigeria</p>
       <button onClick={onEnter} className="mt-12 inline-flex items-center gap-3 border-b border-white/80 pb-3 text-xs uppercase tracking-[.2em] transition hover:text-white/75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Enter invitation <ArrowRight size={15} /></button>
       <p className="mt-16 font-serif text-xl italic text-white/90">Forever remembered, always loved</p>
+    </div>
     </div>
   </main>
 }
