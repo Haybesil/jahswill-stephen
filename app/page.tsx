@@ -464,7 +464,7 @@ function Biography() {
             <p>
               On the platform, he was an energetic, bold and fearless speaker
               whose voice towered like Rutherford. No one found sleep when he
-              mounted the platform. At various funerals, when fetish customs and
+              mounts the platform. At various funerals, when fetish customs and
               cultures contradicted Bible teaching, Brother Uzor would speak and
               rattle the audience to submission and quiet. Yes, he was such a
               speaker.
