@@ -59,14 +59,14 @@ function Entry({ onEnter }: { onEnter: () => void }) {
         height={1024}
         priority
         sizes="100vw"
-        className="absolute inset-x-0 top-0 z-1 mx-auto mt-6 max-h-[90svh] w-auto max-w-full object-contain md:inset-0 md:m-auto md:max-h-svh"
+        className="absolute inset-x-0 top-0 z-1 mx-auto mt-6 max-h-[60svh] w-auto max-w-full object-contain md:inset-0 md:m-auto md:max-h-svh"
       />
       <div className="absolute inset-0 z-10 flex items-center justify-center px-6">
         <div className="flex max-w-3xl flex-col items-center">
           <p className="mb-6 text-xs uppercase tracking-[.32em] text-white/80">
             In loving memory
           </p>
-          <h1 className="font-serif text-5xl font-normal leading-[1.05] tracking-tight sm:text-7xl md:text-8xl">
+          <h1 className="font-serif text-4xl font-normal leading-[1.05] tracking-tight sm:text-7xl md:text-8xl whitespace-nowrap">
             {memorial.name}
           </h1>
           <p className="mt-6 text-sm tracking-[.25em] text-white/85">
