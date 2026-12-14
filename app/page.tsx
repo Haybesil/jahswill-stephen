@@ -22,19 +22,16 @@ const navItems = [
 ]
 
 function Entry({ onEnter }: { onEnter: () => void }) {
-  return <main className="relative grid min-h-svh overflow-hidden bg-[#21191a] text-[#fbf8f3] md:grid-cols-[1fr_1.15fr]">
-    <div className="relative z-10 flex min-h-[48svh] flex-col items-center justify-center px-6 py-16 text-center md:min-h-svh md:px-12">
-      <p className="mb-6 text-xs uppercase tracking-[.32em] text-[#d2b5a8]">In loving memory</p>
+  return <main className="relative flex min-h-svh items-center justify-center overflow-hidden bg-[#241b1d] px-6 py-16 text-center text-white">
+    <Image src="/memorial-hero.png" alt="Portrait of Stephen" width={775} height={1024} priority sizes="100vw" className="absolute inset-0 m-auto max-h-svh w-auto max-w-full object-contain" />
+    <div className="relative z-10 flex max-w-3xl flex-col items-center">
+      <p className="mb-6 text-xs uppercase tracking-[.32em] text-white/80">In loving memory</p>
       <h1 className="font-serif text-6xl font-normal leading-[1.05] tracking-tight sm:text-7xl md:text-8xl">{memorial.name}</h1>
-      <p className="mt-6 text-sm tracking-[.25em] text-[#eee4dc]">{memorial.years}</p>
-      <span aria-hidden="true" className="my-9 h-px w-20 bg-[#b78b81]" />
-      <p className="text-sm tracking-[.18em] text-[#e7d6ce]">Memorial service · Lagos, Nigeria</p>
-      <button onClick={onEnter} className="mt-12 inline-flex items-center gap-3 border-b border-[#c9a59a] pb-3 text-xs uppercase tracking-[.2em] transition hover:text-[#d7b6aa] focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#d7b6aa]">Enter invitation <ArrowRight size={15} /></button>
-    </div>
-    <div className="relative min-h-[52svh] md:min-h-svh">
-      <Image src="/memorial-hero.png" alt="White flowers and a candle in a quiet memorial setting" fill priority sizes="(max-width: 768px) 100vw, 55vw" className="object-cover" />
-      <div className="absolute inset-0 bg-gradient-to-t from-[#21191a]/60 via-transparent to-[#21191a]/15" />
-      <p className="absolute bottom-8 left-0 right-0 text-center font-serif text-xl italic text-white/90">Forever remembered, always loved</p>
+      <p className="mt-6 text-sm tracking-[.25em] text-white/85">{memorial.years}</p>
+      <span aria-hidden="true" className="my-9 h-px w-20 bg-white/70" />
+      <p className="text-sm tracking-[.18em] text-white/85">Memorial service · Lagos, Nigeria</p>
+      <button onClick={onEnter} className="mt-12 inline-flex items-center gap-3 border-b border-white/80 pb-3 text-xs uppercase tracking-[.2em] transition hover:text-white/75 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white">Enter invitation <ArrowRight size={15} /></button>
+      <p className="mt-16 font-serif text-xl italic text-white/90">Forever remembered, always loved</p>
     </div>
   </main>
 }
