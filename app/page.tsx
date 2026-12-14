@@ -376,7 +376,7 @@ function Biography() {
         </p>
         <h2 className="mt-4 max-w-3xl font-serif text-4xl font-normal leading-[1.08] tracking-tight sm:text-5xl">
           The life and times of
-          <span className="mt-2 block">Stephen Nwabueze Igweuzor</span>
+          <span className="mt-2 block">Br. Stephen Nwabueze Igweuzor</span>
         </h2>
 
         <div className="mt-12 grid gap-12 md:grid-cols-[15rem_minmax(0,1fr)] md:gap-14">
